@@ -1,0 +1,9 @@
+metric,condition,source,n,mean,std,median
+dead_count,After,fiji_clean,1,56.0,,56.0
+dead_count,After,raw,2,36.0,12.727922061357855,36.0
+dead_count,Before,fiji_clean,1,28.0,,28.0
+dead_count,Before,raw,2,7.5,3.5355339059327378,7.5
+live_count,After,fiji_clean,1,5.0,,5.0
+live_count,After,raw,2,54.5,37.476659402887016,54.5
+live_count,Before,fiji_clean,1,29.0,,29.0
+live_count,Before,raw,2,87.5,50.204581464244875,87.5

@@ -1,0 +1,13 @@
+metric,condition,source,n,mean,std,median
+dab_area_pct,Negative,fiji_clean,3,0.0013333333333333333,0.002309401076758503,0.0
+dab_area_pct,Negative,raw,7,19.93475714285714,20.245246212700334,23.7401
+dab_area_pct,Positive,fiji_clean,3,55.367333333333335,1.1010496507121443,55.551
+dab_area_pct,Positive,raw,6,35.49243333333333,22.410018723835698,38.9004
+dab_area_pct,Treated,fiji_clean,3,30.438666666666666,3.789909541576595,30.503
+dab_area_pct,Treated,raw,6,42.608066666666666,48.67914326886481,28.79905
+mean_red,Negative,fiji_clean,1,1.578,,1.578
+mean_red,Negative,raw,2,13.7821,17.25863805113254,13.7821
+mean_red,Positive,fiji_clean,1,64.045,,64.045
+mean_red,Positive,raw,2,45.0154,26.91191840653505,45.0154
+mean_red,Treated,fiji_clean,1,28.813,,28.813
+mean_red,Treated,raw,2,27.3995,1.9992737131268425,27.3995
