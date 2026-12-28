@@ -59,6 +59,7 @@ Vérification de la structure des colonnes, de l’absence d’invalides/doublon
 | Positive | Independent (Fiji) | 3 | 55.367 |
 | Treated | Raw | 6 | 42.608 |
 | Treated | Independent (Fiji) | 3 | 30.439 |
+
 **B. Intensité moyenne rouge — mean_red :**
 | Condition | Source | Effectif (n) | Moyenne |
 | --- | --- | --- | --- |
@@ -71,6 +72,7 @@ Vérification de la structure des colonnes, de l’absence d’invalides/doublon
 #### - Variation associée au traitement et observations :
 ![Comparaison IHC](results/figures/ihc_comparison.png)
 Figure 1 : Comparaison graphique des résultats IHC entre les laboratoires (Raw) et la référence indépendante (Fiji).
+
 Par rapport à la condition Positive, le passage à Treated correspond à une variation de dab_area_pct de +7.116 points 35.492 % → 42.608 %) pour Raw et de -24.928 points 55.367 % → 30.439 %) pour Independent, et de mean_red de -17.615 45.015 → 27.400) pour Raw et de -35.232 64.045 → 28.813) pour Independent. Dans comparison_all.csv, Northbridge est proche de Fiji, alors que Westhaven présente des écarts notables (marquage plus élevé en Negative et Treated, plus bas en Positive), avec l’anomalie à 140 % sur IHC_TRT_03.tif.
 ### 4.2. Immunofluorescence (IF) :
 | Condition | Raw — Moyenne mean_red) | Independent (Fiji) — Moyenne mean_red) |
@@ -78,6 +80,7 @@ Par rapport à la condition Positive, le passage à Treated correspond à une va
 | Negative | 13.782 | 1.578 |
 | Positive | 45.015 | 64.045 |
 | Treated | 27.400 | 28.813 |
+
 L’immunofluorescence présente un léger signal en Negative, un fort signal en Positive et un signal moyen en Treated (variation Positive → Treated : -17.615 pour Raw, -35.232 pour Independent), en cohérence qualitative avec l’IHC.
 ### 4.3. Viabilité cellulaire (Before/After) :
 **A. Comptages cellulaires moyens :**
@@ -87,11 +90,13 @@ L’immunofluorescence présente un léger signal en Negative, un fort signal en
 | Raw | After | 54.5 | 36.0 |
 | Independent (Fiji) | Before | 29.0 | 28.0 |
 | Independent (Fiji) | After | 5.0 | 56.0 |
+
 **B. Pourcentage de viabilité cellulaire :**
 | Source | Before (%) | After (%) |
 | --- | --- | --- |
 | Raw | 92.11 % | 60.22 % |
 | Independent (Fiji) | 50.88 % | 8.20 % |
+#### - Comparaison graphique et observation :
 ![Comparaison viabilité](results/figures/viability_comparison.png)
 Figure 3 : Comparaison du pourcentage de viabilité cellulaire avant et après traitement (Raw et Independent (Fiji)).
 Les deux sources indiquent une baisse du taux de viabilité après traitement -31.89 points pour Raw, -42.68 points pour Independent), plus marquée dans l’analyse indépendante.
